@@ -2,7 +2,7 @@
 
 **Oncology Data & Research Operations · Clinical Records Compliance · IT Systems**
 
-Portfolio site and case studies → **[LIVE_URL]**
+Portfolio site and case studies → https://emmafloresramirez.github.io/
 
 ---
 
